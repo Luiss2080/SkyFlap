@@ -13,9 +13,10 @@
   <p>
     <a href="#-inicio-rápido">Inicio rápido</a> ·
     <a href="#-características">Características</a> ·
-    <a href="#-arquitectura">Arquitectura</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -29,7 +30,7 @@ SkyFlap es una recreación de Flappy Bird para escritorio. El repositorio conser
 
 > Fotograma compuesto con los sprites reales del repositorio y las funciones de `flappy_logic.py` (posición de tubos y hueco), generado en modo headless; no es una grabación del bucle de juego.
 
-## 📱 Capturas
+### 📱 Más capturas
 
 Fotogramas reales del bucle de `Final6.py`, sin modificar el código. Se ejecutó sin ventana (SDL en modo `dummy`) y un script pulsaba `Espacio`.
 
@@ -114,6 +115,11 @@ python -m pytest
 ```
 
 Son **15 tests** (comprobados: 15 pasan): cubren la lógica pura y la carga de recursos. En un entorno sin pantalla ni audio: `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest`. GitHub Actions lo ejecuta en cada push a `main` y en cada pull request. El bucle gráfico no se prueba automáticamente.
+
+## 🔒 Seguridad
+
+- Juego local sin cuentas y sin conexión a internet.
+- Los problemas de seguridad se informan según la [política de seguridad](SECURITY.md).
 
 ## 🚧 Lo que todavía no existe
 
