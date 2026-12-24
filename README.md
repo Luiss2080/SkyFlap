@@ -29,6 +29,19 @@ SkyFlap es una recreación de Flappy Bird para escritorio. El repositorio conser
 
 > Fotograma compuesto con los sprites reales del repositorio y las funciones de `flappy_logic.py` (posición de tubos y hueco), generado en modo headless; no es una grabación del bucle de juego.
 
+## 📱 Capturas
+
+Fotogramas reales del bucle de `Final6.py`, sin modificar el código. Se ejecutó sin ventana (SDL en modo `dummy`) y un script pulsaba `Espacio`.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/inicio.png" width="200" alt="Inicio de la partida con el pájaro solo, 0 puntos y tres vidas" /><br /><sub>Inicio de la partida</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/cruzando-tubos.png" width="200" alt="Pájaro cruzando el hueco entre dos tubos con 7 puntos" /><br /><sub>Cruzando el hueco entre los tubos</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/nueve-puntos.png" width="200" alt="Pájaro en un hueco más alto con 9 puntos y 28 segundos" /><br /><sub>9 puntos: el hueco cambia de altura en cada tubo</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/vida-perdida.png" width="200" alt="Pájaro en el suelo con dos corazones restantes" /><br /><sub>Vida perdida al tocar el suelo: quedan dos corazones</sub></td>
+  </tr>
+</table>
+
 ## ✨ Características
 
 | Característica | Detalle |
